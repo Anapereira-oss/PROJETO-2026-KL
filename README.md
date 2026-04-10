@@ -1,4 +1,4 @@
-# 📊 Projeto de Implantação de ERP
+# 📊 Sistema ERP para Gestão Educacional Digital – Alura
 
 Este repositório tem como objetivo documentar e organizar todas as etapas de um projeto de implantação de um sistema ERP, desde o entendimento do negócio até a entrega final e avaliação de resultados.
 
@@ -30,10 +30,11 @@ O projeto segue uma abordagem incremental baseada em **Sprints**, permitindo evo
 **Foco:** Definir o que será implantado
 
 * Seleção do ERP
-* Definição dos módulos (Financeiro, Estoque, CRM, etc.)
+* Definição dos módulos (Financeiro, Projetos (produção de cursos), CRM, etc.)
 * Limites do projeto (escopo e fora do escopo)
 * Protótipos de telas
-* 📦 **Entrega preliminar**
+* 📦 Entrega preliminar:
+(Documento de escopo + definição dos módulos + protótipos iniciais)
 
 ---
 
@@ -111,13 +112,13 @@ Projeto desenvolvido para fins acadêmicos e prática em gestão de projetos e s
 
 ---
 > [!NOTE]
-> *A organização, execução e entrega do projeto podem sofrer alterações conforme a necessidade.*
+> *O planejamento poderá ser ajustado conforme a evolução do projeto e necessidades identificadas ao longo das Sprints.*
 
 ![Version](https://img.shields.io/badge/Versão%20do%20documento-1.2.0-blue)
 ![Status](https://img.shields.io/badge/Status-Em%20andamento-yellow)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-> **Última atualização:** 29/03/2026.
+> **Última atualização:** 09/04/2026.
 > **Por:** Daniel.
 
 <!-- > [!NOTE]
