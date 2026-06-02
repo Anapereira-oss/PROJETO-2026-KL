@@ -37,9 +37,9 @@
 - ✅ Seleção do ERP (Sponte)
 - ✅ Definição dos módulos (Financeiro, Acadêmico, CRM, Administrativo, Relatórios)
 - ✅ Limites do projeto (escopo e fora do escopo)
-- ⏳ Protótipos de telas (3 telas - Ana)
-- ⏳ Documentação do Sponte (Geison)
-- ⏳ Plano de implementação (Matheus)
+- ✅ Protótipos de telas (3 telas - Ana)
+- ✅ Documentação do Sponte (Geison)
+- ✅ Plano de implementação (Matheus)
 
 **📦 ENTREGA PRELIMINAR:** Documento de escopo + Módulos + Protótipos + Documentação
 
@@ -54,7 +54,7 @@
 ---
 
 ### 🔵 Sprint 3: Estruturação Técnica e Cronograma
-**Status:** ✅ **CONCLUÍDA (HOJE)**
+**Status:** ✅ **CONCLUÍDA**
 **Foco:** Planejamento da execução
 
 **Entregas:**
@@ -130,7 +130,7 @@
 | Sprint | Nome | Foco | Status | Prazo |
 |--------|------|------|--------|-------|
 | 1 | Fundação | Negócio | ✅ Pronto | Concluído |
-| 2 | Escopo | Solução | ⏳ 95% | 31/05/26 |
+| 2 | Escopo | Solução | ✅ Pronto | 31/05/26 |
 | 3 | Estruturação | Técnico | ✅ Pronto | 31/05/26 |
 | 4 | Gestão Integrada | Riscos+KPIs+Encerramento | ❌ Falta | Próx. Semana |
 
@@ -366,9 +366,9 @@ SEXTA PROX.  : ENTREGA FINAL ✅ (OBJETIVO)
 
 ---
 
-**Última atualização:** 31/05/2026 | ![Version](https://img.shields.io/badge/Versão%20do%20documento-1.3.1-blue) | ![Status](https://img.shields.io/badge/Status-Em%20andamento-yellow) | ![License](https://img.shields.io/badge/License-MIT-green)
+**Última atualização:** 02/06/2026 | ![Version](https://img.shields.io/badge/Versão%20do%20documento-1.3.2-blue) | ![Status](https://img.shields.io/badge/Status-Em%20andamento-yellow) | ![License](https://img.shields.io/badge/License-MIT-green)
 
-> **Próximo Update:** Sexta-feira (após conclusão Sprint 4)
+> **Próximo Update:** (após conclusão Sprint 4)
 
 <!-- **Última atualização:** 31/05/2026 | **Versão:** 2.0 (Otimizada) | **Status:** 🟢 ATIVO -->
 
